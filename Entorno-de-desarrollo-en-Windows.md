@@ -43,4 +43,4 @@ Guardar
 	
 2. Seguir el instalador (nota: por defecto viene marcado el instalar HeidiSQL)
 	
-	* En el paso de usuario/contraseña marcar "Use UTF8 as default server's character set"
+	* En el paso de usuario/contraseña marcar `Use UTF8 as default server's character set`
