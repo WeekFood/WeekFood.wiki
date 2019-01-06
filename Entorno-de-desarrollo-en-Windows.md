@@ -18,7 +18,7 @@
 	* Ir a `C:\php`
 	* Copiar `php.ini-development` como `php.ini`
 	* Abrir `php.ini` con un editor de texto
-	* Buscar `extension_dir` y decomentar quitando `;` del principio
+	* Buscar `extension_dir = "ext"` y decomentar quitando `;` del principio
 	* Decomentar las siguientes extensiones
 
 ```
